@@ -1,0 +1,83 @@
+# Methods
+
+<!--
+WHAT GOES HERE (Methods row, 60 points, the largest row)
+
+Another researcher should be able to repeat your study from this section alone.
+Write it as what you DID, not what you planned. Paste and revise from your Codebook and
+Qualitative Memo and your Sampling Plan and Pilot.
+
+Each heading below is one piece the rubric looks for. Keep every heading.
+-->
+
+## Unit of Analysis
+
+One case is one public chat message sent by a viewer in one of the 50 channels of the Twitch working corpus between November 18 and 24, 2018: the full text as stored, including emotes, symbols, and pasted phrases. Each message also belongs to a channel, and each channel has a size measured from its viewer counts. Messages from the same channel share that size label.
+
+<!-- Write or paste here: what one case is in your study (one post, one episode, one ad). -->
+
+## Data Source
+
+The study draws on a stratified sample of 1,350 messages with a fixed seed from all 35,267 messages in the Twitch working corpus's chat log, as shipped in the v2v package. The messages were captured from Twitch's public chat interface across six days in November 2018. The shipped sample is a subset of the full 2018 collection because the full dump is too large to ship.
+
+<!--
+Write or paste here: where the material came from, the date range it covers, what you
+left out, and why you left it out.
+-->
+
+## Sample
+
+ A stratified random sample of the Twitch working corpus was drawn with each channel as a stratum. 30 messages were drawn from each channel with the seed set to 313. A channel with fewer than 30 messages contributed all it had. The draw produced 1,350 messages from 50 channels. The 20 pilot messages were then removed, which left 1,330 for the main coding pass. The channels were splitat the median of average concurrent viewership, 25 smaller and 25 larger, to give every message its channel's label.
+
+<!--
+Write or paste here: the sampling plan as you carried it out. How many cases, drawn how,
+and from what larger group.
+-->
+
+## The Codebook
+
+The codebook was hand-written by from the 20 pilot chat messages, then fixed before any sampled chat message was coded. It codes two variables from the message text alone, and one variable based on the channel size.
+
+1. Self-disclosure (self-disclosing, not-self-disclosing, unclassifiable) records whether the viewer shares a personal fact.
+2. Disclosure type (not self-disclosing, age, gender, location, job, education, medical history, personal experiences that are not about health, age, job, or education, and other personal facts) records the kind of personal information a viewer shares.
+3. Channel size (smaller, larger) records the median of average concurrent viewership across the six days of the collection period, coded as smaller or larger than the median.
+
+The full codebook is in Appendix A.
+
+<!--
+Write or paste here: how you built the codebook, and each variable in a sentence or two.
+The full codebook goes in appendix-codebook.qmd, so here you can point to it:
+"The full codebook is in Appendix A."
+-->
+
+## Cases That Did Not Fit
+
+The pilot changed the draft in four ways, all to self-disclosure. One case led to an edge-case revision. The reach of the fourth self-disclosure rule was widened to marking messages with one English word and the rest in another language as unclassifiable, unless the English words themselves state a fact about the sender. Three cases produced a new rule. Bot messages became unclassifiable because they are not human and cannot be interpreted as one. Repeated punctuation, such as a single "?" or a row of question marks, became not self-disclosing when it can be read as a reaction because it has text but says nothing about the sender. And a number, score, or string of digits with no stated fact about the sender ("16-14") became not self-disclosing, because it could be mistaken for an age. Each change was recorded with the pilot reviews behind it in the codebook’s development notes.
+
+Once the codebook was revised, the main sample produced no new cases that did not fit.
+
+<!-- Write or paste here: what you did with the cases that did not sort themselves. -->
+
+## Preparing the Data
+
+The coding sheet returned one file with one row per message: the `id`, the code for self-disclosure and the code for disclosure type. The file was joined to the analysis table by `id`, which added each message's channel, sender, and timestamps. Channel size was built by averaging the `viewers` column across each channel's snapshots and finding the median of the 50 averages. The size label was joined to every message by channel name. 20 pilot messages were dropped at this step, and no other message was dropped.
+
+<!--
+Write or paste here: the wrangling steps in plain words (what you combined, cleaned,
+renamed, or dropped). The code stays in your worksheets; this is the account of it.
+-->
+
+## Reliability
+
+One random message from a random draw of 20 of the channels, 20 messages, was coded with the codebook frozen on 11-26-26. The data has one row per message: ID, channel, sender, message, and the two codes from each pass. All 20 chat messages were coded on 11-27-26 and recoded on 11-30-26, 72 hours later. For the second pass, the IDs and text were shuffled andcopied into a fresh sheet with no code columns so that the first codes were out of sight.
+
+Agreement between the runs was measured using Krippendorff's alpha (α), which compares the observed disagreement to the disagreement expected by chance (Krippendorff, 2019). The threshold was set before coding: a value of 1 means perfect agreement and 0 means agreement no better than chance. The alpha was 0.95 for self-disclosure and 1.00 for disclosure type.
+
+The one disagreement was the result of unclear codebook rules about messages that were in a different language. The disagreement forced a revision in the codebook, which was then frozen before coding the main sample. The study was limited to a single coder, so the reliability estimates reflect one person's own consistency rather than agreement between multiple coders.
+
+<!--
+Write or paste here, from your pilot re-code (there is no second re-code):
+- your stability figure (the agreement number),
+- how it was produced (how many cases, how far apart the two passes were),
+- and one sentence naming the single-coder limitation as such: one person coded everything.
+-->

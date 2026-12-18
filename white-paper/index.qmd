@@ -1,0 +1,23 @@
+# Abstract {.unnumbered}
+
+Twitch allows millions of viewers to watch livestreams while communicating with streamers and other viewers through real-time chat. This study examined whether Twitch channel size is associated with the rate of viewer self-disclosure in chat messages, drawing on parasocial theory and social penetration theory. A stratified sample of 1,330 messages sent between November 18 to 24, 2018 from the 50-channel Twitch working corpus was analyzed. Each message was coded for self-disclosure, disclosure type, and channel size. The results show a statistically significant association between channel size and self-disclosure, with smaller channels having a higher proportion of self-disclosing messages compared to larger channels. However, the effect size was small (Cramér’s V = .18) which indicates that while there is an association, it may not be practically significant. The results suggest that self-disclosure is uncommon in Twitch chat, regardless of channel size, and that further research with a larger sample may help clarify how audience size relates to personal communication in livestreaming communities.
+
+References follow APA 7th edition.
+<!--
+WHAT GOES HERE (Abstract and references row, 20 points, shared with references.qmd)
+
+Write this part last, after the other sections are done.
+
+- 150 to 250 words, in one paragraph, under the Abstract heading above.
+- Four parts, one or two sentences each: your question, your method, your main finding,
+  and what the finding means.
+- Then, on its own line below the abstract, name your citation style in one sentence,
+  for example: References follow APA 7th edition.
+  The rubric asks for the style to be named on this first page.
+
+Also change two lines in _quarto.yml (the file at the top of this folder):
+title: "Your White Paper's Title"  and  author: "Your Name".
+
+These gray notes between the arrow marks never show in your paper. Delete them when you are
+done, or leave them: they cost nothing.
+-->

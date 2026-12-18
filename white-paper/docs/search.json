@@ -1,0 +1,289 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Behind the Usernames: Self-Disclosure in Smaller and Larger Twitch Channels",
+    "section": "",
+    "text": "Abstract\nTwitch allows millions of viewers to watch livestreams while communicating with streamers and other viewers through real-time chat. This study examined whether Twitch channel size is associated with the rate of viewer self-disclosure in chat messages, drawing on parasocial theory and social penetration theory. A stratified sample of 1,330 messages sent between November 18 to 24, 2018 from the 50-channel Twitch working corpus was analyzed. Each message was coded for self-disclosure, disclosure type, and channel size. The results show a statistically significant association between channel size and self-disclosure, with smaller channels having a higher proportion of self-disclosing messages compared to larger channels. However, the effect size was small (Cramér’s V = .18) which indicates that while there is an association, it may not be practically significant. The results suggest that self-disclosure is uncommon in Twitch chat, regardless of channel size, and that further research with a larger sample may help clarify how audience size relates to personal communication in livestreaming communities.\nReferences follow APA 7th edition.",
+    "crumbs": [
+      "Abstract"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 The Question\nLive streaming has changed the way people communicate and build communities online. At its simplest, live streaming is the broadcast of audio and video in real time (Twitch help portal, 2024). With over 240 million monthly active users, Twitch has become one of the most popular live streaming platforms in the world (Ruby, 2026). It has become so popular that, in some cases, there are more people watching others do activities than actually doing the activity themselves (Hilvert-Bruce, et al., 2018). A reason for its popularity is that viewers have opportunities to communicate with streamers and other members of a channel’s community in real time.\nThese interactions can create opportunities for viewers to develop connections and share personal information through chat messages. The online environment of livestreaming may make self-disclosure easier, as viewers often communicate through usernames or pseudonyms rather than their real identities (Daniel, et al., 2025). This anonymity can provide viewers with a greater sense of privacy and comfort when sharing personal details. Previous research has found that individuals who disclose personal information are generally perceived as more likable, suggesting that self-disclosure can contribute to the development of social connections (Collins & Miller, 1994). Similarly, viewers are more likely to continue watching a stream when they perceive the streamer as attentive and responsive to their audience (Wulf, Schneider & Beckert, 2020). However, the opportunities for viewers to interact and develop these connections may differ depending on the size of a channel’s audience. In smaller channels, viewers may have more opportunities to participate in conversations and receive direct responses from streamers or other community members. Larger channels can attract faster-moving chats with more messages and viewers competing for attention (Zhao, et al., 2025).\nExamining how channel size relates to self-disclosure can provide a better understanding of communication within livestreaming communities. For viewers, sharing personal information can help build relationships and strengthen connections with others, but it can also create privacy concerns and expose them to potential harassment. For streamers, understanding how channel size relates to self-disclosure may help inform community guidelines and moderation practices that encourage positive interactions while protecting viewers’ privacy. For researchers, studying the relationship can contribute to the broader understanding of online communication and social dynamics in digital space. This leads this present study to question whether the size of a Twitch channel is associated with the amount of self-disclosure in chat messages.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#what-earlier-studies-found",
+    "href": "01-introduction.html#what-earlier-studies-found",
+    "title": "1  Introduction",
+    "section": "1.2 What Earlier Studies Found",
+    "text": "1.2 What Earlier Studies Found\nThe study builds on previous research on viewers’ self-disclosure in livestreaming communities. The closest study to this project examined the relationship between Twitch channel size, viewer interactions and the development of social connections (Sheng & Kairam, 2020). A survey of 826 Twitch viewers found that doubling channel size lowered the odds of viewers forming weak ties by 22% and strong ties by 33%. These findings suggest that channel size may influence how viewers interact and form relationships within a livestream community. The research in this area is dominated by self-report surveys and interviews, which capture what viewers say about sharing personal information online rather than what they post. Whether the rate of viewer self-disclosure in chat varies with channel size is largely unexamined, which is what this study seeks to address.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#the-theory",
+    "href": "01-introduction.html#the-theory",
+    "title": "1  Introduction",
+    "section": "1.3 The Theory",
+    "text": "1.3 The Theory\nParasocial interaction theory (Horton & Wohl, 1956) holds that consumers of media can develop an ongoing, one-sided relationship with a media personality. Within live streaming communities, viewers may develop this one-sided relationship with streamers through repeated exposure and interaction in the chat. Social penetration theory (Altman & Taylor, 1973) holds that the development of a relationship is specifically accomplished through self‐disclosure (Derlega, et al., 1993) and that disclosure can depend on how intimate and reciprocal a setting feels. Viewers may feel more inclined to share personal information when they perceive a stronger connection with the streamer and channel community (Sherrick, et al., 2023). If smaller channels feel more intimate and reciprocal, then there should be a greater rate of self-disclosing messages in smaller channels.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions-and-hypotheses",
+    "href": "01-introduction.html#research-questions-and-hypotheses",
+    "title": "1  Introduction",
+    "section": "1.4 Research Questions and Hypotheses",
+    "text": "1.4 Research Questions and Hypotheses\nRQ1: Is there a relationship between channel size and the rate of viewer self-disclosure in chat messages among channels in the Twitch working corpus?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html",
+    "href": "02-methods.html",
+    "title": "2  Methods",
+    "section": "",
+    "text": "2.1 Unit of Analysis\nOne case is one public chat message sent by a viewer in one of the 50 channels of the Twitch working corpus between November 18 and 24, 2018: the full text as stored, including emotes, symbols, and pasted phrases. Each message also belongs to a channel, and each channel has a size measured from its viewer counts. Messages from the same channel share that size label.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#data-source",
+    "href": "02-methods.html#data-source",
+    "title": "2  Methods",
+    "section": "2.2 Data Source",
+    "text": "2.2 Data Source\nThe study draws on a stratified sample of 1,350 messages with a fixed seed from all 35,267 messages in the Twitch working corpus’s chat log, as shipped in the v2v package. The messages were captured from Twitch’s public chat interface across six days in November 2018. The shipped sample is a subset of the full 2018 collection because the full dump is too large to ship.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#sample",
+    "href": "02-methods.html#sample",
+    "title": "2  Methods",
+    "section": "2.3 Sample",
+    "text": "2.3 Sample\nA stratified random sample of the Twitch working corpus was drawn with each channel as a stratum. 30 messages were drawn from each channel with the seed set to 313. A channel with fewer than 30 messages contributed all it had. The draw produced 1,350 messages from 50 channels. The 20 pilot messages were then removed, which left 1,330 for the main coding pass. The channels were splitat the median of average concurrent viewership, 25 smaller and 25 larger, to give every message its channel’s label.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#the-codebook",
+    "href": "02-methods.html#the-codebook",
+    "title": "2  Methods",
+    "section": "2.4 The Codebook",
+    "text": "2.4 The Codebook\nThe codebook was hand-written by from the 20 pilot chat messages, then fixed before any sampled chat message was coded. It codes two variables from the message text alone, and one variable based on the channel size.\n\nSelf-disclosure (self-disclosing, not-self-disclosing, unclassifiable) records whether the viewer shares a personal fact.\nDisclosure type (not self-disclosing, age, gender, location, job, education, medical history, personal experiences that are not about health, age, job, or education, and other personal facts) records the kind of personal information a viewer shares.\nChannel size (smaller, larger) records the median of average concurrent viewership across the six days of the collection period, coded as smaller or larger than the median.\n\nThe full codebook is in Appendix A.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#cases-that-did-not-fit",
+    "href": "02-methods.html#cases-that-did-not-fit",
+    "title": "2  Methods",
+    "section": "2.5 Cases That Did Not Fit",
+    "text": "2.5 Cases That Did Not Fit\nThe pilot changed the draft in four ways, all to self-disclosure. One case led to an edge-case revision. The reach of the fourth self-disclosure rule was widened to marking messages with one English word and the rest in another language as unclassifiable, unless the English words themselves state a fact about the sender. Three cases produced a new rule. Bot messages became unclassifiable because they are not human and cannot be interpreted as one. Repeated punctuation, such as a single “?” or a row of question marks, became not self-disclosing when it can be read as a reaction because it has text but says nothing about the sender. And a number, score, or string of digits with no stated fact about the sender (“16-14”) became not self-disclosing, because it could be mistaken for an age. Each change was recorded with the pilot reviews behind it in the codebook’s development notes.\nOnce the codebook was revised, the main sample produced no new cases that did not fit.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#preparing-the-data",
+    "href": "02-methods.html#preparing-the-data",
+    "title": "2  Methods",
+    "section": "2.6 Preparing the Data",
+    "text": "2.6 Preparing the Data\nThe coding sheet returned one file with one row per message: the id, the code for self-disclosure and the code for disclosure type. The file was joined to the analysis table by id, which added each message’s channel, sender, and timestamps. Channel size was built by averaging the viewers column across each channel’s snapshots and finding the median of the 50 averages. The size label was joined to every message by channel name. 20 pilot messages were dropped at this step, and no other message was dropped.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#reliability",
+    "href": "02-methods.html#reliability",
+    "title": "2  Methods",
+    "section": "2.7 Reliability",
+    "text": "2.7 Reliability\nOne random message from a random draw of 20 of the channels, 20 messages, was coded with the codebook frozen on 11-26-26. The data has one row per message: ID, channel, sender, message, and the two codes from each pass. All 20 chat messages were coded on 11-27-26 and recoded on 11-30-26, 72 hours later. For the second pass, the IDs and text were shuffled andcopied into a fresh sheet with no code columns so that the first codes were out of sight.\nAgreement between the runs was measured using Krippendorff’s alpha (α), which compares the observed disagreement to the disagreement expected by chance (Krippendorff, 2019). The threshold was set before coding: a value of 1 means perfect agreement and 0 means agreement no better than chance. The alpha was 0.95 for self-disclosure and 1.00 for disclosure type.\nThe one disagreement was the result of unclear codebook rules about messages that were in a different language. The disagreement forced a revision in the codebook, which was then frozen before coding the main sample. The study was limited to a single coder, so the reliability estimates reflect one person’s own consistency rather than agreement between multiple coders.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "3  Results",
+    "section": "",
+    "text": "3.1 Descriptive Statistics\nThe analysis dataset held 1,330 messages, of which 5 were coded as self-disclosing.\nThe 1,330 coded messages were coded on two hand-coded variables, and Table 3.1 gives every code by channel size. The smaller-channel group holds 592 messages from 25 channels, and the larger-channel group holds 738 messages from 25 channels. Most messages were not self-disclosing, 836 (63 percent). Unclassifiable messages made up 489 (37 percent), and only 5 messages (0.4 percent) were self-disclosing. Of the 5 self-disclosing messages, 4 came from smaller channels and 1 from a larger one. By type, one stated an age, one stated a location, and three were coded as another personal fact.\nTable 3.1: Distribution of self-disclosure by channel size.\n\n\n\n\n\n\nchannel size\nself-disclosure\nn\npercent\n\n\n\n\n1\n0\n426\n72.0\n\n\n1\n1\n4\n0.7\n\n\n1\n2\n162\n27.4\n\n\n2\n0\n410\n55.6\n\n\n2\n1\n1\n0.1\n\n\n2\n2\n327\n44.3\nTable 3.2: Type of disclosure in self-disclosing messages.\n\n\n\n\n\n\ndisclosure type\nn\n\n\n\n\n1\n1\n\n\n3\n1\n\n\n8\n3",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#figures",
+    "href": "03-results.html#figures",
+    "title": "3  Results",
+    "section": "3.2 Figures",
+    "text": "3.2 Figures\n\n\n\n\n\n\n\n\nFigure 3.1: Self-disclosure within each channel size.\n\n\n\n\n\nFigure 3.1 compares the percentage of self-disclosing, non-self-disclosing, and unclassifiable messages across smaller and larger Twitch channels.\n\n\n\n\n\n\n\n\nFigure 3.2: Types of self-disclosure by channel size.\n\n\n\n\n\nFigure 3.2 shows the distribution of self-disclosure types across smaller and larger Twitch channels. Only the 5 self-disclosing messages are included, with 4 from smaller channels and 1 from a larger channel.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#the-test",
+    "href": "03-results.html#the-test",
+    "title": "3  Results",
+    "section": "3.3 The Test",
+    "text": "3.3 The Test\n\n\nRows: 1,330\nColumns: 2\n$ channel_size    &lt;fct&gt; 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, …\n$ self_disclosure &lt;fct&gt; 2, 0, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, …\n\n\n[1] 1330\n\n\n\n    Pearson's Chi-squared test\n\ndata:  counts\nX-squared = 42.263, df = 2, p-value = 0.0000000006647\n\n\nCramer's V |       95% CI\n-------------------------\n0.18       | [0.13, 1.00]\n\n- One-sided CIs: upper bound fixed at [1.00].\n\n\nThe chi-square test indicates whether there is an association between channel size and self-disclosure, χ²(2, N = 1,330) = 42.26, p &lt; .001, Cramér’s V = .18.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#qualitative-themes",
+    "href": "03-results.html#qualitative-themes",
+    "title": "3  Results",
+    "section": "3.4 Qualitative Themes",
+    "text": "3.4 Qualitative Themes\nThe themes below emerged from the 1,330 Twitch chat messages. Each theme is described with examples from the material.\n\nEmotes are common. A large portion of the unclassifiable chat messages consisted only of Twitch emotes. For example, messages like “PogChamp” or “LUL” are common and do not convey any personal information about the sender.\nBot messages and promotional content. Some messages appeared to be automated bot messages or promotional content rather than conversations between individual viewers. These included messages promoting other channels, encouraging users to follow accounts and advertising follow-for-follow activity.\nLack of self-disclosure. Only five of the 1,330 messages were coded as self-disclosing. These messages included personal details such as a viewer’s age or information about their personal experiences. For example, one message stated the sender’s age, while another referenced the sender’s experience practicing Brazilian jiu-jitsu.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "4  Discussion",
+    "section": "",
+    "text": "4.1 Answering the Question\nThis study asked whether channel size is associated with self-disclosure in Twitch chat messages. RQ1 did not fit. The results show that there is a statistically significant association between channel size and self-disclosure, with smaller channels having a higher proportion of self-disclosing messages compared to larger channels. However, the effect size was small, indicating that while there is an association, it may not be practically significant.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#significance-and-size",
+    "href": "04-discussion.html#significance-and-size",
+    "title": "4  Discussion",
+    "section": "4.2 Significance and Size",
+    "text": "4.2 Significance and Size\nThe association between channel size and self-disclosure was significant, χ²(2, N = 1,330) = 42.26, p &lt; .001. Its effect was small: Cramér’s V was .18. Although the association was statistically significant, its practical strength was limited. Only five messages were coded as self-disclosing, making the difference in rates small in absolute terms. The result indicates an association in the sample, but it does not establish that channel size causes viewers to disclose personal information.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limits",
+    "href": "04-discussion.html#limits",
+    "title": "4  Discussion",
+    "section": "4.3 Limits",
+    "text": "4.3 Limits\nThe study was limited to a single coder, so the reliability estimates reflect one person’s own consistency rather than agreement between multiple coders. With a second coder, the study could have measured intercoder reliability and identified any ambiguous coding rules. The finding most at risk is RQ1 because it rests on self-disclosure, the variable that needs the most judgement.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "05-reflection.html",
+    "href": "05-reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "The hardest part of this study was the size of the coding job. Coding a sample of 1,350 messages took approximately 8.5 hours, as a smaller sample was expected to contain too few self-disclosing messages for comparison. There were a few coding rules that were unclear at first, particularly the rule about messages that were in a different language. During the pilot, one message contained a single English word, while the remainder was written in a language that could not be understood. In the codebook revision, the message was classified as unclassifiable because the full message could not be understood as a whole. The study examines only 1,330 sampled Twitch chat messages, meaning the findings may not represent communication across the entire platform. The data could not answer whether the observed associations were due to channel size or other unmeasured factors. The data also cannot explain why viewers choose to share personal information or what their intentions are when posting messages. A future study could use multiple coders to improve reliability and reduce potential bias in the coding process. It may also include an interview component to explore the motivations behind self-disclosure in Twitch chat messages.",
+    "crumbs": [
+      "Reflection"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Altman, I., & Taylor, D. A. (1973). Social penetration: The development of interpersonal relationships. Holt, Rinehart & Winston. https://archive.org/details/socialpenetratio00altm\nCollins, N. L., & Miller, L. C. (1994). Self-disclosure and liking: A meta-analytic review. Psychological Bulletin, 116(3), 457. https://doi.org/10.1037/0033-2909.116.3.457\nDaniel Jr., E. S., Orme, S., & Ferchaud, A. (2025). Why can’t we be friends (with streamers) Content creators and streamers’ perception of parasocial relationships and audience management. MedieKultur: Journal of Media & Communication Research, 40(78), 145–166.\nDerlega, V. J., Metts, S., Petronio, S., & Margulis, S. T. (1993). Self-disclosure. Sage Publications, Inc. https://us2.sagepub.com/en-us/nam/self-disclosure/book3320\nHilvert-Bruce, Z., Neill, J. T., Sjöblom, M., & Hamari, J. (2018). Social motivations of live-streaming viewer engagement on Twitch. Computers in Human Behavior, 84, 58–67. https://doi.org/10.1016/j.chb.2018.02.013\nHorton, D., & Wohl, R. R. (1956). Mass communication and para-social interaction. Psychiatry: Journal for the Study of Interpersonal Processes, 19, 215–229. https://doi.org/10.1080/00332747.1956.11023049\nKrippendorff, K. (2019). Content analysis: An introduction to its methodology. Content Analysis: An Introduction to Its Methodology. https://doi.org/10.4135/9781071878781\nRuby, D. (2022, April 7). Twitch users — How many people use twitch (2022). Demandsage. https://www.demandsage.com/twitch-users/\nSheng, J. T., & Kairam, S. R. (2020). From virtual strangers to IRL friends. Proceedings of the ACM on Human-Computer Interaction, 4(CSCW2), 1–34. https://doi.org/10.1145/3415165\nSherrick, B., Smith, C., Jia, Y., Thomas, B., & Franklin, S. B. (2023). How parasocial phenomena contribute to sense of community on Twitch. Journal of Broadcasting & Electronic Media, 67(1), 47–67. https://doi.org/10.1080/08838151.2022.2151599\nTwitch help portal. (2024). Twitch.Tv. https://help.twitch.tv/s/article/how-do-i-stream-faq?language=en_US\nWulf, T., Schneider, F. M., & Beckert, S. (2020). Watching players: An exploration of media enjoyment on Twitch. Games & Culture, 15(3), 328–346. https://doi.org/10.1177/1555412018788161\nZhao, K., Hong, Y., Ma, T., Lu, Y., & Hu, Y. (2025). Lost in the crowd: How group size and content moderation shape user engagement in live streaming. Information Systems Research (INFORMS), 36(4), 2076–2095. https://doi.org/10.1287/isre.2022.0086",
+    "crumbs": [
+      "References"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html",
+    "href": "appendix-codebook.html",
+    "title": "Appendix A — Codebook",
+    "section": "",
+    "text": "A.1 Variable 1: Self-Disclosure\nThis is the codebook the final coding pass used. Its last section, the development notes, records how the pilot reviews shaped the rules.\nOne case is one public chat message sent by a viewer in one of the 50 channels of the Twitch working corpus between November 18 and 24, 2018: the full text as stored, including emotes, symbols, and pasted phrases. Each message also belongs to a channel, and each channel has a size measured from its viewer counts. Messages from the same channel share that size label.\nThree variables are coded in every case, self-disclosure, disclosure type, and channel size. Each is defined below with its allowed codes, the rule for each code, decision rules for borderline cases, and paraphrased examples.\nConceptual Definition: Whether the viewer shares a personal fact: not self-disclosing, self-disclosing, or unclassifiable.\nOperational Definition: Read the whole message. Mark 1 if any clause states a fact about the viewer in one of these areas: age, gender, location, job, education, health history, or personal life events. Otherwise, mark 0. If the message cannot be judged from the text, mark 2.\nLevel of Measurement: Nominal: three named categories with no order.\nCoded Values: 0 = not self-disclosing. 1 = self-disclosing. 2 = unclassifiable.\nEdge-case Decision Rules: 1. Emote-only and command messages are marked 2 because they cannot be judged.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-1-self-disclosure",
+    "href": "appendix-codebook.html#variable-1-self-disclosure",
+    "title": "Appendix A — Codebook",
+    "section": "",
+    "text": "A person’s feelings at the moment (I’m so excited) are marked as 0 because it does not share a personal fact or reveal identifiable information.\nPersonal life events stated as a fact (My husband just proposed) are marked 1. Personal life events not stated as a fact (Weddings are fun) are marked 0, because they do not reveal identifiable information.\nA message written in a language other than English cannot be classified and is marked 2. If the message also contains a few English words, mark 2. If the message also contains a few English words that state a fact about the sender (“I’m from Germany”), code 1.\nA bot message is not human and therefore unclassifiable, code 2.\nA message of repeated punctuation (such as a single “?” or a row of question marks) can be read as a reaction and is marked 0. A row of symbols that cannot be read at all (€Ð¾Ð²Ð) is marked 2.\nA number, score, or string of digits with no stated fact about the sender (“16-14”) is coded 0. A number counts as an age only when the message says it is the sender’s (“I’m 16”).",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-2-disclosure-type",
+    "href": "appendix-codebook.html#variable-2-disclosure-type",
+    "title": "Appendix A — Codebook",
+    "section": "A.2 Variable 2: Disclosure Type",
+    "text": "A.2 Variable 2: Disclosure Type\nConceptual Definition: The kind of personal information a viewer shares: not self-disclosing, age, gender, location, job, education, medical history, personal experiences that are not about health, age, job, or education, and other personal facts.\nOperational Definition: Only code messages marked 1 on Variable 1. Find the clause that states the fact about the viewer and match it to one category below. If the message states facts in two categories, mark the one that appears first. Messages marked 0 or 2 on Variable 1 are marked 0 here.\nLevel of Measurement: Nominal: named categories with no order.\nCoded Values: 0 = not self-disclosing or unclassifiable. 1 = age. 2 = gender. 3 = location. 4 = job. 5 = education. 6 = medical history. 7 = personal experiences that are not about health, age, job, or education. 8 = other personal fact about viewer.\nEdge-case Decision Rules: 1. A message mentioning a complete birthdate marks as 1. A message mentioning a date without a year is marked at 0 because it does not reveal a viewer’s age.\n\nA message mentioning gender is only marked 2 if it pertains to the viewer (I hate being a girl, periods suck). If a message does not (I’m with the boys), then it is marked 0.\nA message mentioning time and time zones (It is 1 pm CT here) are coded as 3. If a message only mentions time (It is 1 pm) but without the time zone, then it is marked as 0 because it does not reveal where a viewer is located.\nMessages mentioning a place of work marks as 4. Messages mentioning work but no specific occupation is mentioned (I’m so tired from work) are marked as 0.\nMessages mentioning specific schools, year in school, or field of study are marked as 5. If a message mentions education but with no specific school, year, or field of study mentioned (I’m tired of school), it is marked as 0.\nIf a message contains any stated condition, diagnosis, injury, surgery, or treatment, then it is marked as 6. A message containing a feeling in the moment (I’m tired) is marked as 0 because it is a feeling rather than a fact.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-3-channel-size",
+    "href": "appendix-codebook.html#variable-3-channel-size",
+    "title": "Appendix A — Codebook",
+    "section": "A.3 Variable 3: Channel Size",
+    "text": "A.3 Variable 3: Channel Size\nConceptual Definition: How large or small a channel is: smaller or larger.\nOperational Definition: Find each channel’s average concurrent viewership from the viewers column. Find the median of these 50 averages. Mark 1 if a channel’s average is below the median and 2 if it is at or above it. Mark 0 for no viewer data.\nLevel of Measurement: Ordinal: two categories ordered from smaller to larger.\nCoded Values: 0 = no viewer data (missing). 1 = smaller channel. 2 = larger channel.\nEdge-case Decision Rules:\n\nA channel that ties at the median is marked as 2 to keep the two groups (smaller and larger).\nChannels with no viewer data are excluded, and the median is recoded over the remaining channels. The exclusion is reported.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#decision-rules-for-the-whole-codebook",
+    "href": "appendix-codebook.html#decision-rules-for-the-whole-codebook",
+    "title": "Appendix A — Codebook",
+    "section": "A.4 Decision rules for the whole codebook",
+    "text": "A.4 Decision rules for the whole codebook\nThese rules settle the hard cases met in the first 20 messages.\n\nIf a message cannot be understood without the message before it (“same”, “me too”), read the one message before it.\nIf a message states facts in two or more categories (age and job), only code once.\nIf a personal fact is sent across two messages (“I’m a” then “nurse”), code each message on its own words and do not combine them.\nA sexually explicit chat is marked out of frame, replaced, and never used as an example.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#examples",
+    "href": "appendix-codebook.html#examples",
+    "title": "Appendix A — Codebook",
+    "section": "A.5 Examples:",
+    "text": "A.5 Examples:\nEach example is paraphrased from twitch chats in the archive.\nSelf-disclosure 0, not self-disclosing\n\nA viewer says they are excited for the next level.\nA viewer says they are logging off and going to bed for the night.\n\nSelf-disclosure 1, self-disclosing\n\nA viewer says they moved to a new city last month.\nA viewer says they just finished their night shift at the hospital.\n\nSelf-disclosure 2, unclassifiable\n\nA viewer sends a chat in Korean text.\nA viewer sends an emote only.\n\nDisclosure type 0, not self-disclosing or unclassifiable\n\nA viewer says they are excited for the next level.\nA viewer sends a chat in Korean text.\n\nDisclosure type 1, age\n\nA viewer mentions they turned 18 the day before.\nA viewer mentions that they are in their thirties.\n\nDisclosure type 2, gender\n\nA viewer states they are a father.\nA viewer appreciates a fellow girl gamer.\n\nDisclosure type 3, location\n\nA viewer mentions a time zone they are watching from.\nA viewer says they moved to a new city last month.\n\nDisclosure type 4, job\n\nA viewer says they just finished their night shift at the hospital.\nA viewer says they work at a vape shop.\n\nDisclosure type 5, education\n\nA viewer states what grade in school they are in.\nA viewer mentions that they went to a specific college.\n\nDisclosure type 6, medical history\n\nA viewer mentions personal medical diagnoses.\nA viewer states they are at a doctor’s appointment and cannot hear the stream.\n\nDisclosure type 7, personal experiences\n\nA viewer says they went on a trip last week and are catching up on streams.\nA viewer mentions that they recently got engaged.\n\nDisclosure type 8, other personal fact\n\nA viewer says they do not have enough money to afford a new graphics card.\nA viewer says they live alone.\n\nMessage length\n\nA viewer types a command that is 5 characters.\nA viewer writes a long message about how much they love the streamer that is 86 characters.\n\nChannel size 0, missing viewer data\n\nA stream that glitches and loses data.\nA private stream that does not have public viewer data.\n\nChannel size 1, smaller channel\n\nAverage concurrent viewership is below the median.\n\nChannel size 2, larger channel\n\nAverage concurrent viewership is over the median.\nAverage concurrent viewership is equal to the median.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#development-notes",
+    "href": "appendix-codebook.html#development-notes",
+    "title": "Appendix A — Codebook",
+    "section": "A.6 Development Notes",
+    "text": "A.6 Development Notes\nThe pilot reviews produced the following changes to the codebook on 11/30/26:\n\nSelf-disclosure rule 4 Before: A message written in a language other than English cannot be classified and is marked 2. After:A message written in a language other than English cannot be classified and is marked 2. If the message also contains a few English words, mark 2. If the message also contains a few English words that state a fact about the sender (“I’m from Germany”), code 1.\nSelf-disclosure rule 5 Before: (No Rule.) After: A bot message is not human and therefore unclassifiable, code 2.\nSelf-disclosure rule 6 Before: (No Rule.) After: A message of repeated punctuation (such as a single “?” or a row of question marks) can be read as a reaction and is marked 0. A row of symbols that cannot be read at all (€Ð¾Ð²Ð) is marked 2.\nSelf-disclosure rule 7 Before: (No Rule.) After: A number, score, or string of digits with no stated fact about the sender (“16-14”) is coded 0. A number counts as an age only when the message says it is the sender’s (“I’m 16”).",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  }
+]

@@ -148,7 +148,7 @@ then `Cramer's V` `0.15`, with its 95% confidence interval beside it.
 **Write:** the APA report of Test 1 (statistic, df, N, p, Cramér's V), then two to three sentences
 for the client on what it means for H1, with the effect size in words.
 
-*Your answer:* Channel type and viewer band are significantly associated, χ²(2, N = 34,766) = 822.66, p < .001, Cramér's V = 0.15. For H1, this means that the size of the association between channel type and viewer band is small to medium, indicating that while there is a relationship, it is not particularly strong. This suggests that while viewer band may influence channel type preference, other factors may also play a role.
+*Your answer:* Channel type and viewer band are significantly associated, χ²(2, N = 34,766) = 822.66, p < .001, Cramér's V = 0.15. For H1, the association is small (V = .15), indicating that while there is a relationship, it is not particularly strong. This suggests that while viewer band may influence channel type preference, other factors may also play a role.
 
 ## Part 3: Test 2, the t-test on your hand-coded variable
 
@@ -187,7 +187,7 @@ its 95% confidence interval. Your numbers depend on your codes.
 **Write:** the APA report of Test 2 (both means and SDs, t, df, p, n, Cohen's d), then two to three
 sentences for the client on what it means for H2. Say the size of the difference in characters.
 
-*Your answer:* Reaction messages (M = 16, SD = 24.2) tend to be shorter than commentary messages (M = 28.2, SD = 27.6), t = 1.2815, df = 25.833, p-value = 0.2114 Cohen's d = 0.46. For H2, this means that while there is a difference in message length between reaction and commentary messages, it is not statistically significant. The effect size indicates a medium difference, suggesting that reaction messages are generally shorter by approximately 12 characters compared to commentary messages.
+*Your answer:* Reaction messages (M = 16, SD = 24.2) tend to be shorter than commentary messages (M = 28.2, SD = 27.6), but the difference was not significant: t(25.83) = 1.28, p = .211, Cohen's d = 0.46, N = 30. For H2, this means that while there is a difference in message length between reaction and commentary messages, it is not statistically significant. The effect size indicates a medium difference, suggesting that reaction messages are generally shorter by approximately 12 characters compared to commentary messages.
 
 ## Part 4: Test 3, the one-way ANOVA
 
@@ -213,7 +213,7 @@ which is `0.004` when rounded.
 **Write:** the APA report of Test 3 (F, both dfs, p, N, eta-squared), then two to three
 sentences for the client on what it means for H3, with the effect size in words.
 
-*Your answer:* Message length differs significantly across viewer bands, F = 66.2, df = 2 and df = 35260, p < 0.001, N = 35,263, Eta2 = 0.004. For H3, this means average message lengths vary by viewer band, with small and medium bands having similar lengths (29.5 and 30.1 characters, respectively) while large bands have shorter messages (18.8 characters). The effect size indicates a small difference, suggesting that while there is a statistically significant difference in message length across viewer bands, the practical significance may be limited.
+*Your answer:* Message length differed significantly across viewer bands, F(2, 35260) = 66.20, p < .001, N = 35,263, Eta2 = .004. For H3, this means average message lengths vary by viewer band, with small and medium bands having similar lengths (29.5 and 30.1 characters, respectively) while large bands have shorter messages (18.8 characters). The effect size is that viewer band accounts for only about 0.4 percent (Eta2 = 0.004) of the variation in message length, so it is a very weak guide to how long any one message will be.
 
 ## Part 5: Test 4, the linear regression
 
@@ -233,7 +233,7 @@ and `35261` DF; `p-value` `0.1016`.
 **Write:** the APA report of Test 4 (b, t, df, p, R-squared), then two to three sentences for
 the client on what it means for H4, with the slope in characters per hour.
 
-*Your answer:* The relationship between message length and hour of the day is not statistically significant, b = 0.0536, t = 1.637, df = 35261, p = 0.1016, R2 < 0.001. For H4, this means that the time of day does not have a meaningful impact on message length, with an estimated increase of only about 0.05 characters per hour. The effect size indicates that message length remains relatively consistent throughout the day.
+*Your answer:* Hour of day (UTC) did not significantly predict message length, b = 0.05, t(35261) = 1.64, p = .102, R² < .001, N = 35,263. For H4, this means that the time of day does not have a meaningful impact on message length, with an estimated increase of only about 0.05 characters per hour. The effect size indicates that message length remains relatively consistent throughout the day.
 
 ## Explain this stage to the client
 
@@ -246,7 +246,7 @@ type, its audience) varies across about fifty channels, not tens of thousands of
 it is weaker evidence than its message count suggests. No R, no column names, no jargon the
 manager would have to look up.
 
-*Your paragraph:* In this stage, I conducted four statistical tests to examine the relationships between viewer band, channel type, message length, and time of day. The results showed that there is a small to medium association between viewer band and channel type, indicating that audience size may influence channel preference. Reaction messages were found to be shorter than commentary messages, but this difference was not statistically significant. Message lengths varied across viewer bands, with larger audiences tending to have shorter messages, though the effect size was small. Finally, the time of day did not significantly affect message length. It is important to note that these findings are based on a specific sample and may not generalize to all Twitch channels or messages. Additionally, the variability in channel characteristics means that these results should be interpreted with caution when considering broader implications.
+*Your paragraph:* In this stage, I conducted four statistical tests to examine the relationships between viewer band, channel type, message length, and time of day. The results showed that there is a small association between viewer band and channel type, indicating that audience size may be linked to channel preference. Reaction messages were found to be shorter than commentary messages, but this difference was not statistically significant. Message lengths varied across viewer bands, with larger audiences tending to have shorter messages, though the effect size was small. Finally, the time of day did not significantly affect message length. It is important to note that these findings are based on a specific sample and may not generalize to all Twitch channels or messages. Additionally, channel type and audience size vary across about fifty channels, not tens of thousands of messages. This means that these results should be interpreted with caution when considering broader implications.
 
 ## Before you submit
 

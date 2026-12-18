@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "MC-451-Workspace",
+			"path": "."
+		}
+	],
+	"settings": {
+		"r.bracketedPaste": false,
+		"r.sessionWatcher": true,
+		"r.plot.useHttpgd": true
+	}
+}

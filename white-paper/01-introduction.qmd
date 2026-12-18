@@ -1,0 +1,37 @@
+# Introduction
+
+<!--
+WHAT GOES HERE (Introduction row, 30 points)
+
+Paste and revise from your Project Prospectus and your Topic Selection and Research Questions.
+
+- Your question, stated plainly in the first paragraph.
+- Why it is worth asking, with the studies that came before you cited.
+- Your theory, doing work: what it leads you to expect, and why.
+- Your research questions or hypotheses, each one numbered (RQ1, H1).
+- Promise only what your study can show.
+-->
+
+## The Question
+
+Live streaming has changed the way people communicate and build communities online. At its simplest, live streaming is the broadcast of audio and video in real time (Twitch help portal, 2024). With over 240 million monthly active users, Twitch has become one of the most popular live streaming platforms in the world (Ruby, 2026). It has become so popular that, in some cases, there are more people watching others do activities than actually doing the activity themselves (Hilvert-Bruce, et al., 2018). A reason for its popularity is that viewers have opportunities to communicate with streamers and other members of a channel's community in real time.
+
+These interactions can create opportunities for viewers to develop connections and share personal information through chat messages. The online environment of livestreaming may make self-disclosure easier, as viewers often communicate through usernames or pseudonyms rather than their real identities (Daniel, et al., 2025). This anonymity can provide viewers with a greater sense of privacy and comfort when sharing personal details. Previous research has found that individuals who disclose personal information are generally perceived as more likable, suggesting that self-disclosure can contribute to the development of social connections (Collins & Miller, 1994). Similarly, viewers are more likely to continue watching a stream when they perceive the streamer as attentive and responsive to their audience (Wulf, Schneider & Beckert, 2020). However, the opportunities for viewers to interact and develop these connections may differ depending on the size of a channel's audience. In smaller channels, viewers may have more opportunities to participate in conversations and receive direct responses from streamers or other community members. Larger channels can attract faster-moving chats with more messages and viewers competing for attention (Zhao, et al., 2025).
+
+Examining how channel size relates to self-disclosure can provide a better understanding of communication within livestreaming communities. For viewers, sharing personal information can help build relationships and strengthen connections with others, but it can also create privacy concerns and expose them to potential harassment. For streamers, understanding how channel size relates to self-disclosure may help inform community guidelines and moderation practices that encourage positive interactions while protecting viewers' privacy. For researchers, studying the relationship can contribute to the broader understanding of online communication and social dynamics in digital space. This leads this present study to question whether the size of a Twitch channel is associated with the amount of self-disclosure in chat messages.
+
+<!-- Write or paste here: the question and why it is worth asking. -->
+
+## What Earlier Studies Found
+
+The study builds on previous research on viewers' self-disclosure in livestreaming communities. The closest study to this project examined the relationship between Twitch channel size, viewer interactions and the development of social connections (Sheng & Kairam, 2020). A survey of 826 Twitch viewers found that doubling channel size lowered the odds of viewers forming weak ties by 22% and strong ties by 33%. These findings suggest that channel size may influence how viewers interact and form relationships within a livestream community. The research in this area is dominated by self-report surveys and interviews, which capture what viewers say about sharing personal information online rather than what they post. Whether the rate of viewer self-disclosure in chat varies with channel size is largely unexamined, which is what this study seeks to address.
+
+<!-- Write or paste here: the studies your question builds on, each one cited. -->
+
+## The Theory
+
+Parasocial interaction theory (Horton & Wohl, 1956) holds that consumers of media can develop an ongoing, one-sided relationship with a media personality. Within live streaming communities, viewers may develop this one-sided relationship with streamers through repeated exposure and interaction in the chat. Social penetration theory (Altman & Taylor, 1973) holds that the development of a relationship is specifically accomplished through self‐disclosure (Derlega, et al., 1993) and that disclosure can depend on how intimate and reciprocal a setting feels. Viewers may feel more inclined to share personal information when they perceive a stronger connection with the streamer and channel community (Sherrick, et al., 2023). If smaller channels feel more intimate and reciprocal, then there should be a greater rate of self-disclosing messages in smaller channels.
+
+## Research Questions and Hypotheses
+
+RQ1: Is there a relationship between channel size and the rate of viewer self-disclosure in chat messages among channels in the Twitch working corpus?

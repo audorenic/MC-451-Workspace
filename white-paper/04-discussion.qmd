@@ -1,0 +1,37 @@
+# Discussion
+
+<!--
+WHAT GOES HERE (Discussion row, 50 points)
+
+Now say what the results mean. The rubric looks for each heading below.
+-->
+
+## Answering the Question
+
+This study asked whether channel size is associated with self-disclosure in Twitch chat messages. RQ1 did not fit. The results show that there is a statistically significant association between channel size and self-disclosure, with smaller channels having a higher proportion of self-disclosing messages compared to larger channels. However, the effect size was small, indicating that while there is an association, it may not be practically significant.
+
+<!--
+Write here: the answer to the question your Introduction asked, in your first sentence.
+Then what your theory expected, and whether the result fits it.
+-->
+
+## Significance and Size
+
+The association between channel size and self-disclosure was significant, χ²(2, N = 1,330) = 42.26, p < .001. Its effect was small: Cramér’s V was .18. Although the association was statistically significant, its practical strength was limited. Only five messages were coded as self-disclosing, making the difference in rates small in absolute terms. The result indicates an association in the sample, but it does not establish that channel size causes viewers to disclose personal information.
+
+<!--
+Write here: whether the result was statistically significant, and, separately, how big the
+effect is in practice. Describe the effect size accurately: a small effect is small, even
+when p is below .05.
+-->
+
+## Limits
+
+The study was limited to a single coder, so the reliability estimates reflect one person's own consistency rather than agreement between multiple coders. With a second coder, the study could have measured intercoder reliability and identified any ambiguous coding rules. The finding most at risk is RQ1 because it rests on self-disclosure, the variable that needs the most judgement.
+
+<!--
+Write here: the study's limits, stated honestly. Include:
+- the single-coder design: one person coded every case,
+- the second-coder counterfactual: what a second coder would have added, and which of your
+  findings is most at risk without one.
+-->

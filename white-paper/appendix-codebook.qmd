@@ -1,0 +1,215 @@
+# Codebook
+
+This is the codebook the final coding pass used. Its last section, the development notes, records how the pilot reviews shaped the rules.
+
+One case is one public chat message sent by a viewer in one of the 50 channels of the Twitch working corpus between November 18 and 24, 2018: the full text as stored, including emotes, symbols, and pasted phrases. Each message also belongs to a channel, and each channel has a size measured from its viewer counts. Messages from the same channel share that size label.
+
+Three variables are coded in every case, self-disclosure, disclosure type, and channel size. Each is defined below with its allowed codes, the rule for each code, decision rules for borderline cases, and paraphrased examples.
+
+## Variable 1: Self-Disclosure
+
+Conceptual Definition:
+Whether the viewer shares a personal fact: not self-disclosing, self-disclosing, or unclassifiable.
+
+Operational Definition:
+Read the whole message. Mark 1 if any clause states a fact about the viewer in one of these areas: age, gender, location, job, education, health history, or personal life events. Otherwise, mark 0. If the message cannot be judged from the text, mark 2.
+
+Level of Measurement:
+Nominal: three named categories with no order.
+
+Coded Values:
+0 = not self-disclosing. 1 = self-disclosing. 2 = unclassifiable.
+
+Edge-case Decision Rules:
+1. Emote-only and command messages are marked 2 because they cannot be judged.
+
+2. A person’s feelings at the moment (I’m so excited) are marked as 0 because it does not share a personal fact or reveal identifiable information.
+
+3. Personal life events stated as a fact (My husband just proposed) are marked 1. Personal life events not stated as a fact (Weddings are fun) are marked 0, because they do not reveal identifiable information.
+
+4. A message written in a language other than English cannot be classified and is marked 2. If the message also contains a few English words, mark 2. If the message also contains a few English words that state a fact about the sender ("I'm from Germany"), code 1.
+
+5. A bot message is not human and therefore unclassifiable, code 2.
+
+6. A message of repeated punctuation (such as a single "?" or a row of question marks) can be read as a reaction and is marked 0. A row of symbols that cannot be read at all (€Ð¾Ð²Ð) is marked 2.
+
+7. A number, score, or string of digits with no stated fact about the sender ("16-14") is coded 0. A number counts as an age only when the message says it is the sender's ("I'm 16").
+
+
+## Variable 2: Disclosure Type
+
+Conceptual Definition:
+The kind of personal information a viewer shares: not self-disclosing, age, gender, location, job, education, medical history, personal experiences that are not about health, age, job, or education, and other personal facts.
+
+Operational Definition:
+Only code messages marked 1 on Variable 1. Find the clause that states the fact about the viewer and match it to one category below. If the message states facts in two categories, mark the one that appears first. Messages marked 0 or 2 on Variable 1 are marked 0 here.
+
+Level of Measurement:
+Nominal: named categories with no order.
+
+Coded Values:
+0 = not self-disclosing or unclassifiable. 1 = age. 2 = gender. 3 = location. 4 = job. 5 = education. 6 = medical history. 7 = personal experiences that are not about health, age, job, or education. 8 = other personal fact about viewer.
+
+Edge-case Decision Rules:
+1. A message mentioning a complete birthdate marks as 1. A message mentioning a date without a year is marked at 0 because it does not reveal a viewer’s age.
+
+2. A message mentioning gender is only marked 2 if it pertains to the viewer (I hate being a girl, periods suck). If a message does not (I’m with the boys), then it is marked 0.
+
+3. A message mentioning time and time zones (It is 1 pm CT here) are coded as 3. If a message only mentions time (It is 1 pm) but without the time zone, then it is marked as 0 because it does not reveal where a viewer is located.
+
+4. Messages mentioning a place of work marks as 4. Messages mentioning work but no specific occupation is mentioned (I’m so tired from work) are marked as 0.
+
+5. Messages mentioning specific schools, year in school, or field of study are marked as 5. If a message mentions education but with no specific school, year, or field of study mentioned (I’m tired of school), it is marked as 0.
+
+6. If a message contains any stated condition, diagnosis, injury, surgery, or treatment, then it is marked as 6. A message containing a feeling in the moment (I'm tired) is marked as 0 because it is a feeling rather than a fact.
+
+## Variable 3: Channel Size
+
+Conceptual Definition:
+How large or small a channel is: smaller or larger.
+
+Operational Definition:
+Find each channel's average concurrent viewership from the viewers column. Find the median of these 50 averages. Mark 1 if a channel's average is below the median and 2 if it is at or above it. Mark 0 for no viewer data.
+
+Level of Measurement:
+Ordinal: two categories ordered from smaller to larger.
+
+Coded Values:
+0 = no viewer data (missing). 1 = smaller channel. 2 = larger channel.
+
+Edge-case Decision Rules:
+
+1. A channel that ties at the median is marked as 2 to keep the two groups (smaller and larger).
+
+2. Channels with no viewer data are excluded, and the median is recoded over the remaining channels. The exclusion is reported.
+
+
+## Decision rules for the whole codebook
+These rules settle the hard cases met in the first 20 messages.
+
+1. If a message cannot be understood without the message before it ("same", "me too"), read the one message before it.
+
+2. If a message states facts in two or more categories (age and job), only code once.
+
+3. If a personal fact is sent across two messages ("I'm a" then "nurse"), code each message on its own words and do not combine them.
+
+4. A sexually explicit chat is marked out of frame, replaced, and never used as an example.
+
+
+## Examples:
+Each example is paraphrased from twitch chats in the archive.
+
+Self-disclosure 0, not self-disclosing
+
+1. A viewer says they are excited for the next level.
+
+2. A viewer says they are logging off and going to bed for the night.
+
+Self-disclosure 1, self-disclosing
+
+1. A viewer says they moved to a new city last month.
+
+2. A viewer says they just finished their night shift at the hospital.
+
+Self-disclosure 2, unclassifiable
+
+1. A viewer sends a chat in Korean text.
+
+2. A viewer sends an emote only.
+
+Disclosure type 0, not self-disclosing or unclassifiable
+
+1. A viewer says they are excited for the next level.
+
+2. A viewer sends a chat in Korean text.
+
+Disclosure type 1, age
+
+1. A viewer mentions they turned 18 the day before.
+
+2. A viewer mentions that they are in their thirties.
+
+Disclosure type 2, gender
+
+1. A viewer states they are a father.
+
+2. A viewer appreciates a fellow girl gamer.
+
+Disclosure type 3, location
+
+1. A viewer mentions a time zone they are watching from.
+
+2. A viewer says they moved to a new city last month.
+
+Disclosure type 4, job
+
+1. A viewer says they just finished their night shift at the hospital.
+
+2. A viewer says they work at a vape shop.
+
+Disclosure type 5, education
+
+1. A viewer states what grade in school they are in.
+
+2. A viewer mentions that they went to a specific college.
+
+Disclosure type 6, medical history
+
+1. A viewer mentions personal medical diagnoses.
+
+2. A viewer states they are at a doctor’s appointment and cannot hear the stream.
+
+Disclosure type 7, personal experiences
+
+1. A viewer says they went on a trip last week and are catching up on streams.
+
+2. A viewer mentions that they recently got engaged.
+
+Disclosure type 8, other personal fact
+
+1. A viewer says they do not have enough money to afford a new graphics card.
+
+2. A viewer says they live alone.
+
+Message length
+
+1. A viewer types a command that is 5 characters.
+
+2. A viewer writes a long message about how much they love the streamer that is 86 characters.
+
+Channel size 0, missing viewer data
+
+1. A stream that glitches and loses data.
+
+2. A private stream that does not have public viewer data.
+
+Channel size 1, smaller channel
+
+1. Average concurrent viewership is below the median.
+
+Channel size 2, larger channel
+
+1. Average concurrent viewership is over the median.
+
+2. Average concurrent viewership is equal to the median.
+
+## Development Notes
+The pilot reviews produced the following changes to the codebook on 11/30/26:
+
+1. Self-disclosure rule 4
+    Before: A message written in a language other than English cannot be classified and is marked 2.
+    After:A message written in a language other than English cannot be classified and is marked 2. If the message also contains a few English words, mark 2. If the message also contains a few English words that state a fact about the sender ("I'm from Germany"), code 1.
+
+2. Self-disclosure rule 5
+    Before: (No Rule.)
+    After: A bot message is not human and therefore unclassifiable, code 2.
+
+3. Self-disclosure rule 6
+    Before: (No Rule.)
+    After: A message of repeated punctuation (such as a single "?" or a row of question marks) can be read as a reaction and is marked 0. A row of symbols that cannot be read at all (€Ð¾Ð²Ð) is marked 2.
+
+4. Self-disclosure rule 7
+    Before: (No Rule.)
+    After: A number, score, or string of digits with no stated fact about the sender ("16-14") is coded 0. A number counts as an age only when the message says it is the sender's ("I'm 16").
+
+

@@ -1,0 +1,15 @@
+# Reflection {.unnumbered}
+
+<!--
+
+WHAT GOES HERE (Reflection row, 15 points)
+
+One paragraph, outside IMRaD, that names all four:
+- what proved harder than you expected,
+- where a coding rule was unclear once you used it,
+- what your data could not answer,
+- what a second attempt would change.
+It is graded on candor and precision, not on whether the study went well.
+-->
+
+The hardest part of this study was the size of the coding job. Coding a sample of 1,350 messages took approximately 8.5 hours, as a smaller sample was expected to contain too few self-disclosing messages for comparison. There were a few coding rules that were unclear at first, particularly the rule about messages that were in a different language. During the pilot, one message contained a single English word, while the remainder was written in a language that could not be understood. In the codebook revision, the message was classified as unclassifiable because the full message could not be understood as a whole. The study examines only 1,330 sampled Twitch chat messages, meaning the findings may not represent communication across the entire platform. The data could not answer whether the observed associations were due to channel size or other unmeasured factors. The data also cannot explain why viewers choose to share personal information or what their intentions are when posting messages. A future study could use multiple coders to improve reliability and reduce potential bias in the coding process. It may also include an interview component to explore the motivations behind self-disclosure in Twitch chat messages.
